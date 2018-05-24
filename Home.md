@@ -30,3 +30,5 @@ And when someone successfully creates a Business Card, he or she will receive an
 ![](https://lh5.googleusercontent.com/XO8nCmevHQCKCawlu5VwqYXJKUMlpjD6Y99T-C2MjF8bR9FAT6K87GUuzIq2lDUdRxC5IyDSp0V_pTQfwLH2=w1366-h662-rw)
 
 All the data insert into the database.
+
+![](https://lh3.googleusercontent.com/xe6L3AJaoc98G--_gGB-DgreBfXQnYQF4Ve-xBq2FoLZydtKjaFwzFBNfHlt0c5kTGBvNpZflhLqc8GI7Ywk=w1366-h662-rw)
